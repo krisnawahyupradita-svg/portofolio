@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Krisna Wahyu Pradita – Future Bar Portfolio</title>
+    <link rel="stylesheet" href="style (2).css" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Libraries (tanpa integrity agar tidak diblokir browser) -->
+    <script src="https://cdn.jsdelivr.net/npm/three@0.152.2/build/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@motionone/dom@10.16.4/dist/motion-one.umd.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/animejs@3.2.1/lib/anime.min.js"></script>
+</head>
+<body>
+    <!-- 3D Canvas -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Neon grid overlay -->
+    <div class="neon-grid"></div>
+
+    <!-- Custom cursor -->
+    <div id="custom-cursor">
+        <div class="cursor-dot"></div>
+        <div class="cursor-ring"></div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-martini-glass-citrus"></i>
+            <span>KRISNA<span class="accent">.dev</span></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#about"><i class="fa-solid fa-user-astronaut"></i> About</a></li>
+            <li><a href="#projects"><i class="fa-solid fa-code"></i> Projects</a></li>
+            <li><a href="#skills"><i class="fa-solid fa-bolt"></i> Skills</a></li>
+            <li><a href="#contact"><i class="fa-solid fa-satellite-dish"></i> Contact</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-glow"></div>
+        <div class="hero-content">
+            <span class="hero-badge">
+                <i class="fa-solid fa-circle"></i> AVAILABLE FOR HIRE
+            </span>
+            <h1 class="glitch" data-text="Krisna Wahyu Pradita">Krisna Wahyu Pradita</h1>
+            <p class="tagline">
+                <span class="typing" id="typing"></span><span class="caret">|</span>
+            </p>
+            <div class="hero-actions">
+                <a href="#projects" class="cta-button">
+                    <i class="fa-solid fa-rocket"></i> View Projects
+                </a>
+                <a href="#contact" class="cta-button secondary">
+                    <i class="fa-solid fa-envelope"></i> Contact Me
+                </a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fa-solid fa-chevron-down"></i>
+        </div>
+    </header>
+
+    <section id="about" class="section">
+        <div class="section-header">
+            <i class="fa-solid fa-whiskey-glass section-icon"></i>
+            <h2>About Me</h2>
+        </div>
+        <div class="about-card">
+            <img src="aset/pp p9.jpg" alt="Profile Photo" class="profile-photo" />
+            <div class="about-text">
+                <p>Hello! Saya <strong>Krisna</strong>, saya adalah mahasiswa Universitas Pamulang Kampus Serang semester 5,
+                     program studi Sistem Informasi, keahlian saya adalah merancang topologi jaringan, crimping, dan konfigurasi mikrotik dasar.</p>
+                <div class="about-stats">
+                    <div class="stat"><i class="fa-solid fa-fire"></i><span>20+</span><small>Projects</small></div>
+                    <div class="stat"><i class="fa-solid fa-cocktail"></i><span>&infin;</span><small>Coffees</small></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <div class="section-header">
+            <i class="fa-solid fa-flask-vial section-icon"></i>
+            <h2>Projects</h2>
+        </div>
+
+        <p class="projects-subtitle">
+            Kumpulan proyek Pemrograman Web dari GitHub (UTS, P18, P11, P8, dan P9) yang terintegrasi dan dapat dijalankan langsung di dalam portofolio.
+        </p>
+
+        <div class="projects-filter" role="tablist" aria-label="Filter Proyek">
+            <button type="button" class="filter-btn active" data-filter="all">Semua (5)</button>
+            <button type="button" class="filter-btn" data-filter="uts">UTS</button>
+            <button type="button" class="filter-btn" data-filter="web">HTML &amp; CSS</button>
+            <button type="button" class="filter-btn" data-filter="js">JavaScript</button>
+        </div>
+
+        <div class="grid projects-grid">
+            <!-- Project 1: UTS -->
+            <article class="card project-card" data-category="uts web">
+                <div class="project-preview js-open-preview"
+                     role="button"
+                     tabindex="0"
+                     aria-label="Tampilkan preview Website Seminar Teknologi Informasi"
+                     data-title="Website Seminar Teknologi Informasi (UTS)"
+                     data-src="projects/project-uts/index.html"
+                     data-github="https://github.com/krisnawahyupradita-svg/project-uts"
+                     data-pages="https://krisnawahyupradita-svg.github.io/project-uts/">
+                    <iframe src="projects/project-uts/index.html" title="Preview UTS" loading="lazy" tabindex="-1"></iframe>
+                    <span class="preview-overlay"><i class="fa-solid fa-expand"></i> Klik untuk Interaktif</span>
+                </div>
+                <div class="project-meta">
+                    <span class="project-badge">UTS</span>
+                    <div class="project-tags">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                    </div>
+                </div>
+                <h3>Website Seminar TI</h3>
+                <p>Website informasi seminar multi-halaman lengkap dengan halaman Pembicara, Jadwal, Dokumentasi foto/video, dan Registrasi.</p>
+                <div class="project-actions">
+                    <button type="button" class="project-btn primary js-open-preview"
+                            data-title="Website Seminar Teknologi Informasi (UTS)"
+                            data-src="projects/project-uts/index.html"
+                            data-github="https://github.com/krisnawahyupradita-svg/project-uts"
+                            data-pages="https://krisnawahyupradita-svg.github.io/project-uts/">
+                        <i class="fa-solid fa-play"></i> Tampilkan
+                    </button>
+                    <a href="https://github.com/krisnawahyupradita-svg/project-uts" target="_blank" rel="noopener noreferrer" class="project-btn">
+                        <i class="fa-brands fa-github"></i> GitHub
+                    </a>
+                    <a href="https://krisnawahyupradita-svg.github.io/project-uts/" target="_blank" rel="noopener noreferrer" class="project-btn icon-only" title="Buka GitHub Pages">
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
+            </article>
+
+            <!-- Project 2: P18 -->
+            <article class="card project-card" data-category="js">
+                <div class="project-preview js-open-preview"
+                     role="button"
+                     tabindex="0"
+                     aria-label="Tampilkan preview Tangkap Tombolnya P18"
+                     data-title="Tangkap Tombolnya (Pertemuan 18)"
+                     data-src="projects/p18/index.html"
+                     data-github="https://github.com/krisnawahyupradita-svg/p18"
+                     data-pages="https://krisnawahyupradita-svg.github.io/p18/">
+                    <iframe src="projects/p18/index.html" title="Preview Pertemuan 18" loading="lazy" tabindex="-1"></iframe>
+                    <span class="preview-overlay"><i class="fa-solid fa-expand"></i> Klik untuk Interaktif</span>
+                </div>
+                <div class="project-meta">
+                    <span class="project-badge">P18</span>
+                    <div class="project-tags">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JavaScript</span>
+                    </div>
+                </div>
+                <h3>Tangkap Tombolnya</h3>
+                <p>Mini game interaktif berbasis JavaScript DOM di mana tombol berpindah posisi acak setiap kali kursor diarahkan mendekat.</p>
+                <div class="project-actions">
+                    <button type="button" class="project-btn primary js-open-preview"
+                            data-title="Tangkap Tombolnya (Pertemuan 18)"
+                            data-src="projects/p18/index.html"
+                            data-github="https://github.com/krisnawahyupradita-svg/p18"
+                            data-pages="https://krisnawahyupradita-svg.github.io/p18/">
+                        <i class="fa-solid fa-play"></i> Tampilkan
+                    </button>
+                    <a href="https://github.com/krisnawahyupradita-svg/p18" target="_blank" rel="noopener noreferrer" class="project-btn">
+                        <i class="fa-brands fa-github"></i> GitHub
+                    </a>
+                    <a href="https://krisnawahyupradita-svg.github.io/p18/" target="_blank" rel="noopener noreferrer" class="project-btn icon-only" title="Buka GitHub Pages">
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
+            </article>
+
+            <!-- Project 3: P11 -->
+            <article class="card project-card" data-category="web">
+                <div class="project-preview js-open-preview"
+                     role="button"
+                     tabindex="0"
+                     aria-label="Tampilkan preview E-Commerce ShopShop P11"
+                     data-title="E-Commerce ShopShop (Pertemuan 11)"
+                     data-src="projects/p11/index.html"
+                     data-github="https://github.com/krisnawahyupradita-svg/p11"
+                     data-pages="https://krisnawahyupradita-svg.github.io/p11/">
+                    <iframe src="projects/p11/index.html" title="Preview Pertemuan 11" loading="lazy" tabindex="-1"></iframe>
+                    <span class="preview-overlay"><i class="fa-solid fa-expand"></i> Klik untuk Interaktif</span>
+                </div>
+                <div class="project-meta">
+                    <span class="project-badge">P11</span>
+                    <div class="project-tags">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                    </div>
+                </div>
+                <h3>E-Commerce ShopShop</h3>
+                <p>Website toko online statis dengan banner promosi, katalog produk pilihan, informasi tentang toko, dan kontak.</p>
+                <div class="project-actions">
+                    <button type="button" class="project-btn primary js-open-preview"
+                            data-title="E-Commerce ShopShop (Pertemuan 11)"
+                            data-src="projects/p11/index.html"
+                            data-github="https://github.com/krisnawahyupradita-svg/p11"
+                            data-pages="https://krisnawahyupradita-svg.github.io/p11/">
+                        <i class="fa-solid fa-play"></i> Tampilkan
+                    </button>
+                    <a href="https://github.com/krisnawahyupradita-svg/p11" target="_blank" rel="noopener noreferrer" class="project-btn">
+                        <i class="fa-brands fa-github"></i> GitHub
+                    </a>
+                    <a href="https://krisnawahyupradita-svg.github.io/p11/" target="_blank" rel="noopener noreferrer" class="project-btn icon-only" title="Buka GitHub Pages">
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
+            </article>
+
+            <!-- Project 4: P8 -->
+            <article class="card project-card" data-category="web">
+                <div class="project-preview js-open-preview"
+                     role="button"
+                     tabindex="0"
+                     aria-label="Tampilkan preview Website Kegiatan Mahasiswa P8"
+                     data-title="Website Kegiatan Mahasiswa (Pertemuan 8)"
+                     data-src="projects/p8/index.html"
+                     data-github="https://github.com/krisnawahyupradita-svg/p8"
+                     data-pages="https://krisnawahyupradita-svg.github.io/p8/">
+                    <iframe src="projects/p8/index.html" title="Preview Pertemuan 8" loading="lazy" tabindex="-1"></iframe>
+                    <span class="preview-overlay"><i class="fa-solid fa-expand"></i> Klik untuk Interaktif</span>
+                </div>
+                <div class="project-meta">
+                    <span class="project-badge">P8</span>
+                    <div class="project-tags">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                    </div>
+                </div>
+                <h3>Kegiatan Mahasiswa</h3>
+                <p>Website portal kegiatan mahasiswa dengan struktur navigasi Beranda, Profil, dan halaman Formulir Pendaftaran.</p>
+                <div class="project-actions">
+                    <button type="button" class="project-btn primary js-open-preview"
+                            data-title="Website Kegiatan Mahasiswa (Pertemuan 8)"
+                            data-src="projects/p8/index.html"
+                            data-github="https://github.com/krisnawahyupradita-svg/p8"
+                            data-pages="https://krisnawahyupradita-svg.github.io/p8/">
+                        <i class="fa-solid fa-play"></i> Tampilkan
+                    </button>
+                    <a href="https://github.com/krisnawahyupradita-svg/p8" target="_blank" rel="noopener noreferrer" class="project-btn">
+                        <i class="fa-brands fa-github"></i> GitHub
+                    </a>
+                    <a href="https://krisnawahyupradita-svg.github.io/p8/" target="_blank" rel="noopener noreferrer" class="project-btn icon-only" title="Buka GitHub Pages">
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
+            </article>
+
+            <!-- Project 5: P9 -->
+            <article class="card project-card" data-category="web">
+                <div class="project-preview js-open-preview"
+                     role="button"
+                     tabindex="0"
+                     aria-label="Tampilkan preview Profil Mahasiswa P9"
+                     data-title="Profil Mahasiswa (Pertemuan 9)"
+                     data-src="projects/p9/profil.html"
+                     data-github="https://github.com/krisnawahyupradita-svg/p9"
+                     data-pages="https://krisnawahyupradita-svg.github.io/p9/profil.html">
+                    <iframe src="projects/p9/profil.html" title="Preview Pertemuan 9" loading="lazy" tabindex="-1"></iframe>
+                    <span class="preview-overlay"><i class="fa-solid fa-expand"></i> Klik untuk Interaktif</span>
+                </div>
+                <div class="project-meta">
+                    <span class="project-badge">P9</span>
+                    <div class="project-tags">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                    </div>
+                </div>
+                <h3>Profil Mahasiswa</h3>
+                <p>Halaman kartu biodata mahasiswa Program Studi Sistem Informasi berisi foto profil, NIM, hobi, dan daftar keahlian.</p>
+                <div class="project-actions">
+                    <button type="button" class="project-btn primary js-open-preview"
+                            data-title="Profil Mahasiswa (Pertemuan 9)"
+                            data-src="projects/p9/profil.html"
+                            data-github="https://github.com/krisnawahyupradita-svg/p9"
+                            data-pages="https://krisnawahyupradita-svg.github.io/p9/profil.html">
+                        <i class="fa-solid fa-play"></i> Tampilkan
+                    </button>
+                    <a href="https://github.com/krisnawahyupradita-svg/p9" target="_blank" rel="noopener noreferrer" class="project-btn">
+                        <i class="fa-brands fa-github"></i> GitHub
+                    </a>
+                    <a href="https://krisnawahyupradita-svg.github.io/p9/profil.html" target="_blank" rel="noopener noreferrer" class="project-btn icon-only" title="Buka GitHub Pages">
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Project Live Preview Modal -->
+    <div id="project-modal" class="project-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-project-title">
+        <div class="project-modal-backdrop" data-close-modal></div>
+        <div class="project-modal-dialog">
+            <div class="project-modal-header">
+                <div class="modal-title-group">
+                    <i class="fa-solid fa-display"></i>
+                    <h3 id="modal-project-title">Live Project Preview</h3>
+                </div>
+                <div class="project-modal-controls">
+                    <button type="button" class="modal-tool-btn active" data-viewport="desktop" title="Tampilan Desktop">
+                        <i class="fa-solid fa-desktop"></i> Desktop
+                    </button>
+                    <button type="button" class="modal-tool-btn" data-viewport="mobile" title="Tampilan Mobile">
+                        <i class="fa-solid fa-mobile-screen-button"></i> Mobile
+                    </button>
+                    <button type="button" class="modal-tool-btn" id="modal-reload-btn" title="Muat Ulang Preview">
+                        <i class="fa-solid fa-rotate-right"></i>
+                    </button>
+                    <a id="modal-github-link" href="#" target="_blank" rel="noopener noreferrer" class="modal-tool-btn">
+                        <i class="fa-brands fa-github"></i> GitHub
+                    </a>
+                    <a id="modal-pages-link" href="#" target="_blank" rel="noopener noreferrer" class="modal-tool-btn">
+                        <i class="fa-solid fa-globe"></i> Live URL
+                    </a>
+                    <a id="modal-local-link" href="#" target="_blank" rel="noopener noreferrer" class="modal-tool-btn" title="Buka di Tab Baru">
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                    <button type="button" class="modal-close-btn" data-close-modal aria-label="Tutup Preview">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="project-modal-body">
+                <iframe id="modal-project-iframe" src="about:blank" title="Live Project Frame"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <section id="education" class="section">
+        <div class="section-header">
+            <i class="fa-solid fa-graduation-cap section-icon"></i>
+            <h2>Education</h2>
+        </div>
+        <div class="timeline">
+            <div class="timeline-item">
+                <i class="fa-solid fa-university"></i>
+                <div>
+                    <h3>Mahasiswa Program Studi Sistem Informasi</h3>
+                    <p>University Pamulang Kampus Serang (2024-Sekarang)</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <i class="fa-solid fa-palette"></i>
+                <div>
+                    <h3>Teknik Komputer & Jaringan</h3>
+                    <p>Smkn 1 Kragilan (2021‑2024)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section">
+        <div class="section-header">
+            <i class="fa-solid fa-microchip section-icon"></i>
+            <h2>Skills</h2>
+        </div>
+        <div class="skills-grid">
+            <div class="skill-tag"><i class="fa-brands fa-html5"></i> HTML</div>
+            <div class="skill-tag"><i class="fa-brands fa-css3-alt"></i> CSS</div>
+            <div class="skill-tag"><i class="fa-brands fa-js"></i> JavaScript</div>
+            <div class="skill-tag"><i class="fa-brands"></i> Mikrotik</div>
+            <div class="skill-tag"><i class="fa-brands"></i> Topology</div>
+            <div class="skill-tag"><i class="fa-brands"></i> Crimping</div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="section-header">
+            <i class="fa-solid fa-satellite-dish section-icon"></i>
+            <h2>Contact</h2>
+        </div>
+        <div class="contact-grid">
+            <a href="mailto:krisnawahyupradita@gmail.com" class="contact-item">
+                <i class="fa-solid fa-envelope"></i>
+                <span>krisnawahyupradita@gmail.com</span>
+            </a>
+            <a href="tel:+6281234567890" class="contact-item">
+                <i class="fa-solid fa-phone"></i>
+                <span>+62 812 3456 7890</span>
+            </a>
+            <a href="https://www.instagram.com/_krsnawhy/" target="_blank" class="contact-item">
+                <i class="fa-brands fa-instagram"></i>
+                <span>_krsnawhy</span>
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        <p><i class="fa-solid fa-martini-glass"></i> &copy; 2026 Krisna Wahyu Pradita. Crafted with neon &amp; code.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
