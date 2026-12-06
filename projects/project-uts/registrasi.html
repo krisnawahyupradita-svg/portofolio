@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UTS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- header -->
+     <header>
+        <h1>Website Seminar Teknologi Informasi</h1>
+        <p>Kalimat Sambutan</p>
+     </header>
+
+     <!-- navbar -->
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="pembicara.html">Pembicara</a>
+        <a href="jadwal.html">Jadwal</a>
+        <a href="dokumentasi.html">Dokumentasi</a>
+        <a href="registrasi.html">Registrasi</a>
+    </nav>
+
+    <section>
+        <h2>Registrasi Seminar</h2>
+        <p>Untuk Registrasi</p>
+    </section>
+
+    <main>
+        <section>
+            <h2>Form Pendaftaran</h2>
+            <!--Form-->
+        <form>
+            <!-- type text -->
+             <label>Nama :</label>
+             <input type="text" name="nama" 
+             placeholder="masukan nama anda" required><br>
+
+            <!-- type email -->
+             <label>Email :</label>
+             <input type="email" name="email"
+              placeholder="masukan email anda" required><br>
+
+            <!-- date -->
+             <label>Tanggal Lahir :</label>
+             <input type="date" name="tanggal_lahir" required><br>
+
+            <!-- time -->
+             <label>Waktu Daftar :</label>
+             <input type="time" name="daftar" /><br />
+
+            <!-- number -->
+            <label>Umur :</label>
+            <input type="number" name="umur" min="1" max="100" /><br />
+
+            <!-- Radio Button -->
+            <label>Gender :</label>
+            <input type="radio" name="gender"
+            value="laki-laki">Laki-Laki
+            <input type="radio" name="gender"
+            value="perempuan">Perempuan<br>
+
+            <!-- textarea -->
+             <label>Alamat Lengkap :</label>
+             <textarea name="alamat" rows="3"
+             cols="30" placeholder="masukan alamat lengkap anda"></textarea><br>
+
+            <!-- button -->
+             <button type="submit">Registrasi</button>
+             <button type="reset">Reset</button>
+        </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Website Seminar Teknologi Informasi</p>
+    </footer>
+</body>
+</html>
